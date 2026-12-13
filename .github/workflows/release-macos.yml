@@ -77,6 +77,14 @@ jobs:
           cp vendor/clash-verge-service-ipc/target/aarch64-apple-darwin/release/clash-verge-service-install src-tauri/resources/
           cp vendor/clash-verge-service-ipc/target/aarch64-apple-darwin/release/clash-verge-service-uninstall src-tauri/resources/
 
+      - name: Download GeoIP/GeoSite resources
+        run: |
+          mkdir -p src-tauri/resources
+          curl -fSL https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb -o src-tauri/resources/Country.mmdb
+          curl -fSL https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb -o src-tauri/resources/ASN.mmdb
+          curl -fSL https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat -o src-tauri/resources/geosite.dat
+          curl -fSL https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat -o src-tauri/resources/geoip.dat
+
       - name: Build frontend & Tauri macOS bundle (unsigned)
         run: |
           pnpm exec tauri build --target aarch64-apple-darwin --bundles app
