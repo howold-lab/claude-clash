@@ -1,0 +1,17 @@
+{
+  "time": "2026-10-27T05:38:37.822774+00:00",
+  "sources": [
+    {
+      "file": "allow-list.sorl",
+      "source": "https://raw.githubusercontent.com/pluwen/china-domain-allowlist/main/allow-list.sorl",
+      "sha256": "c3b6d7ebb18ae56362fbeb06faabb1c7abcd972a45cf2da2aebab65173721bc2",
+      "bytes": 18411
+    },
+    {
+      "file": "cncidr.yaml",
+      "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt",
+      "sha256": "ce5122e6bb0e0a3a0738b34d6aebfdf6b521ad22b689b46149ae19249bfca0b3",
+      "bytes": 219337
+    }
+  ]
+}
