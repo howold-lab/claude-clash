@@ -1,0 +1,36 @@
+{
+  "source": "Maintainer-supplied Shadowrocket DIRECT export: 代理.md",
+  "source_sha256": "318fae764f7f0f3577e5bc42c7399c33f69f28a6964089598b40bb2e71c182b5",
+  "source_bytes": 4086176,
+  "source_rules": 122121,
+  "source_types": {
+    "DOMAIN-SUFFIX": 111583,
+    "DOMAIN": 96,
+    "IP-ASN": 1,
+    "IP-CIDR": 6956,
+    "IP-CIDR6": 3484,
+    "GEOIP": 1
+  },
+  "normalization": "Canonical IP networks, duplicate removal, and redundant child suffix/exact host removal; exact domains remain exact and no-resolve networks remain separate.",
+  "additional_rules": [
+    "IP-ASN,132203,DIRECT,no-resolve",
+    "GEOIP,CN,DIRECT"
+  ],
+  "files": {
+    "domains.txt": {
+      "entries": 110351,
+      "bytes": 1615348,
+      "sha256": "a7c459740ae5107455d10ff6ce65b8c687ab132d18f8ce5f6aca15eb1cc10e89"
+    },
+    "ipcidr.txt": {
+      "entries": 10408,
+      "bytes": 167072,
+      "sha256": "458afa60831a1341c2b4c6b845cd33f87fa0987da14617eefac8524bd664d99c"
+    },
+    "ipcidr-no-resolve.txt": {
+      "entries": 32,
+      "bytes": 485,
+      "sha256": "e76434aea91f1498a392bf9c2611615f8e9224e139dd06dfa98d1165d92011b0"
+    }
+  }
+}

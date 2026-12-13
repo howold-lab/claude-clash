@@ -1,0 +1,1640 @@
+[
+  {
+    "index": 0,
+    "type": "IPCIDR",
+    "payload": "127.0.0.2/32",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 1,
+    "type": "DomainSuffix",
+    "payload": "local",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 2,
+    "type": "AND",
+    "payload": "((DomainSuffix,claude.ai) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 3,
+    "type": "DomainSuffix",
+    "payload": "claude.ai",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 4,
+    "type": "AND",
+    "payload": "((DomainSuffix,claude.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 5,
+    "type": "DomainSuffix",
+    "payload": "claude.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 6,
+    "type": "AND",
+    "payload": "((DomainSuffix,anthropic.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 7,
+    "type": "DomainSuffix",
+    "payload": "anthropic.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 8,
+    "type": "AND",
+    "payload": "((DomainSuffix,claudeusercontent.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 9,
+    "type": "DomainSuffix",
+    "payload": "claudeusercontent.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 10,
+    "type": "AND",
+    "payload": "((DomainSuffix,claudemcpcontent.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 11,
+    "type": "DomainSuffix",
+    "payload": "claudemcpcontent.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 12,
+    "type": "AND",
+    "payload": "((DomainSuffix,downloads.claude.ai) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 13,
+    "type": "DomainSuffix",
+    "payload": "downloads.claude.ai",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 14,
+    "type": "AND",
+    "payload": "((DomainSuffix,ant.dev) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 15,
+    "type": "DomainSuffix",
+    "payload": "ant.dev",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 16,
+    "type": "AND",
+    "payload": "((DomainSuffix,antspace.dev) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 17,
+    "type": "DomainSuffix",
+    "payload": "antspace.dev",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 18,
+    "type": "AND",
+    "payload": "((DomainSuffix,clau.de) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 19,
+    "type": "DomainSuffix",
+    "payload": "clau.de",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 20,
+    "type": "AND",
+    "payload": "((DomainSuffix,ipify.org) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 21,
+    "type": "DomainSuffix",
+    "payload": "ipify.org",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 22,
+    "type": "AND",
+    "payload": "((DomainSuffix,ippure.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 23,
+    "type": "DomainSuffix",
+    "payload": "ippure.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 24,
+    "type": "AND",
+    "payload": "((DomainSuffix,ip.net.coffee) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 25,
+    "type": "DomainSuffix",
+    "payload": "ip.net.coffee",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 26,
+    "type": "AND",
+    "payload": "((DomainSuffix,ping0.cc) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 27,
+    "type": "DomainSuffix",
+    "payload": "ping0.cc",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 28,
+    "type": "AND",
+    "payload": "((DomainSuffix,fuck-claude.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 29,
+    "type": "DomainSuffix",
+    "payload": "fuck-claude.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 30,
+    "type": "AND",
+    "payload": "((DomainRegex,(?i)claude) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 31,
+    "type": "DomainRegex",
+    "payload": "(?i)claude",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 32,
+    "type": "AND",
+    "payload": "((DomainRegex,(?i)anthropic) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 33,
+    "type": "DomainRegex",
+    "payload": "(?i)anthropic",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 34,
+    "type": "AND",
+    "payload": "((Domain,icanhazip.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 35,
+    "type": "Domain",
+    "payload": "icanhazip.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 36,
+    "type": "AND",
+    "payload": "((Domain,ipv4.icanhazip.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 37,
+    "type": "Domain",
+    "payload": "ipv4.icanhazip.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 38,
+    "type": "AND",
+    "payload": "((Domain,ipv6.icanhazip.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 39,
+    "type": "Domain",
+    "payload": "ipv6.icanhazip.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 40,
+    "type": "AND",
+    "payload": "((Domain,http-intake.logs.us5.datadoghq.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 41,
+    "type": "Domain",
+    "payload": "http-intake.logs.us5.datadoghq.com",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 42,
+    "type": "AND",
+    "payload": "((ProcessName,Claude) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 43,
+    "type": "ProcessName",
+    "payload": "Claude",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 44,
+    "type": "AND",
+    "payload": "((ProcessName,Claude Helper) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 45,
+    "type": "ProcessName",
+    "payload": "Claude Helper",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 46,
+    "type": "AND",
+    "payload": "((ProcessName,Claude Helper (Renderer)) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 47,
+    "type": "ProcessName",
+    "payload": "Claude Helper (Renderer)",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 48,
+    "type": "AND",
+    "payload": "((ProcessName,claude) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 49,
+    "type": "ProcessName",
+    "payload": "claude",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 50,
+    "type": "AND",
+    "payload": "((IPCIDR,1.1.1.1/32) && (DstPort,443) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 51,
+    "type": "AND",
+    "payload": "((IPCIDR,1.1.1.1/32) && (DstPort,443))",
+    "proxy": "AI Residential Claude",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 52,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.167/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 53,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.67/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 54,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.57/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 55,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.107/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 56,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.27/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 57,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.7/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 58,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.227/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 59,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.47/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 60,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.37/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 61,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.192.77/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 62,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.13/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 63,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.193/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 64,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.33/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 65,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.233/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 66,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.53/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 67,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.63/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 68,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.113/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 69,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.73/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 70,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.43/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 71,
+    "type": "AND",
+    "payload": "((IPCIDR,198.41.200.23/32) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 72,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::1/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 73,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::2/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 74,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::3/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 75,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::4/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 76,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::5/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 77,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::6/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 78,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::7/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 79,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::8/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 80,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::9/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 81,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a0::10/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 82,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::1/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 83,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::2/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 84,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::3/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 85,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::4/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 86,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::5/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 87,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::6/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 88,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::7/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 89,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::8/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 90,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::9/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 91,
+    "type": "AND",
+    "payload": "((IPCIDR,2606:4700:a8::10/128) && (DstPort,7844))",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 92,
+    "type": "AND",
+    "payload": "((DomainSuffix,chatgpt.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 93,
+    "type": "DomainSuffix",
+    "payload": "chatgpt.com",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 94,
+    "type": "AND",
+    "payload": "((DomainSuffix,openai.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 95,
+    "type": "DomainSuffix",
+    "payload": "openai.com",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 96,
+    "type": "AND",
+    "payload": "((DomainSuffix,oaistatic.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 97,
+    "type": "DomainSuffix",
+    "payload": "oaistatic.com",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 98,
+    "type": "AND",
+    "payload": "((DomainSuffix,oaiusercontent.com) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 99,
+    "type": "DomainSuffix",
+    "payload": "oaiusercontent.com",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 100,
+    "type": "AND",
+    "payload": "((ProcessName,Codex) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 101,
+    "type": "ProcessName",
+    "payload": "Codex",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 102,
+    "type": "AND",
+    "payload": "((ProcessName,Codex Helper) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 103,
+    "type": "ProcessName",
+    "payload": "Codex Helper",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 104,
+    "type": "AND",
+    "payload": "((ProcessName,Codex Helper (Renderer)) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 105,
+    "type": "ProcessName",
+    "payload": "Codex Helper (Renderer)",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 106,
+    "type": "AND",
+    "payload": "((ProcessName,codex) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 107,
+    "type": "ProcessName",
+    "payload": "codex",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 108,
+    "type": "AND",
+    "payload": "((ProcessName,clash-verge) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 109,
+    "type": "ProcessName",
+    "payload": "clash-verge",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 110,
+    "type": "AND",
+    "payload": "((ProcessName,clash-verge.exe) && (Network,udp))",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 111,
+    "type": "ProcessName",
+    "payload": "clash-verge.exe",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 112,
+    "type": "DomainSuffix",
+    "payload": "cn",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 113,
+    "type": "DomainSuffix",
+    "payload": "domestic.test",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 114,
+    "type": "IPCIDR",
+    "payload": "1.0.1.0/24",
+    "proxy": "DIRECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 115,
+    "type": "Network",
+    "payload": "udp",
+    "proxy": "REJECT",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  },
+  {
+    "index": 116,
+    "type": "Match",
+    "payload": "",
+    "proxy": "TS Clash Relay",
+    "size": -1,
+    "extra": {
+      "disabled": false,
+      "hitCount": 0,
+      "hitAt": "1969-12-31T16:00:00-08:00",
+      "missCount": 0,
+      "missAt": "1969-12-31T16:00:00-08:00"
+    }
+  }
+]

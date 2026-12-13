@@ -1,0 +1,66 @@
+@use "./layout.scss";
+@use "./page.scss";
+@use "./font.scss";
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+:root {
+  --primary-main: #007aff;
+  --text-primary: #202128;
+  --text-secondary: #70717d;
+  --selection-color: #f5f5f5;
+  --scroller-color: #8c8c8c;
+  --background-color: #f0eef1;
+  --surface-color: #fdfbfc;
+  --sidebar-color: #e8e5e9;
+  --card-shadow: 0 2px 4px rgba(35, 27, 42, 0.025), 0 8px 20px rgba(35, 27, 42, 0.045);
+  --background-color-alpha: rgba(24, 103, 192, 0.1);
+  --border-radius: 8px;
+}
+
+::selection {
+  color: var(--selection-color);
+  background-color: var(--primary-main);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background-color: var(--scroller-color);
+}
+*::-webkit-scrollbar-corner {
+  background-color: transparent;
+}
+
+body {
+  overflow: hidden;
+}
+
+// @media (prefers-color-scheme: dark) {
+//   :root {
+//     background-color: rgba(18, 18, 18, 1);
+//   }
+// }
+
+.user-none {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+[data-dnd-dragging] {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32) !important;
+}

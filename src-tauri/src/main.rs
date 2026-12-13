@@ -1,0 +1,63 @@
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
+use std::process::ExitCode;
+#[cfg(not(all(feature = "perf-harness", target_os = "macos")))]
+use std::sync::atomic::{AtomicUsize, Ordering};
+
+#[cfg(all(feature = "perf-harness", target_os = "macos"))]
+#[path = "../../scripts/perf/app.rs"]
+mod perf;
+
+#[cfg(all(feature = "perf-harness", target_os = "macos"))]
+fn main() -> ExitCode {
+    perf::run()
+}
+
+#[cfg(not(all(feature = "perf-harness", target_os = "macos")))]
+fn main() -> ExitCode {
+    let args: Vec<_> = std::env::args().collect();
+    if let Some(mode) = args
+        .get(1)
+        .filter(|arg| matches!(arg.as_str(), "--diagnostics" | "--diagnostics-mcp"))
+    {
+        return if args.len() == 2 && app_lib::diagnostics_cli(mode == "--diagnostics-mcp") {
+            ExitCode::SUCCESS
+        } else {
+            ExitCode::FAILURE
+        };
+    }
+    if args.get(1).is_some_and(|a| a == "--guard-dns-resolvers") {
+        return if args.len() == 3 && app_lib::resolver_cli(&args[2]) {
+            ExitCode::SUCCESS
+        } else {
+            ExitCode::FAILURE
+        };
+    }
+    if args.get(1).is_some_and(|a| a == "--guard-dns-service") {
+        return if args.len() == 3 && app_lib::dns_service_cli(&args[2]) {
+            ExitCode::SUCCESS
+        } else {
+            ExitCode::FAILURE
+        };
+    }
+    let default_parallelism = std::thread::available_parallelism().map(|n| n.get()).unwrap_or(1);
+    let worker_limit = std::cmp::min(default_parallelism, 8);
+    let blocking_limit = 2 * worker_limit;
+
+    #[allow(clippy::unwrap_used)]
+    let tokio_runtime = tokio::runtime::Builder::new_multi_thread()
+        .worker_threads(worker_limit)
+        .max_blocking_threads(blocking_limit)
+        .enable_all()
+        .thread_name_fn(|| {
+            static ATOMIC_ID: AtomicUsize = AtomicUsize::new(0);
+            let id = ATOMIC_ID.fetch_add(1, Ordering::SeqCst);
+            format!("clash-verge-runtime-{id}")
+        })
+        .build()
+        .unwrap();
+    let tokio_handle = tokio_runtime.handle();
+    tauri::async_runtime::set(tokio_handle.clone());
+
+    app_lib::run()
+}

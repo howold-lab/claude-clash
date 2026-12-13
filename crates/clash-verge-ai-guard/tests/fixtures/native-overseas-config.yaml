@@ -1,0 +1,239 @@
+mixed-port: 0
+mode: rule
+log-level: silent
+ipv6: false
+allow-lan: false
+bind-address: 127.0.0.1
+dns:
+  enable: true
+  nameserver:
+  - tcp://127.0.0.1:18531#TS Clash Relay
+  direct-nameserver:
+  - tcp://127.0.0.1:18531#DIRECT
+  default-nameserver:
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - tcp://127.0.0.1:18531
+  nameserver-policy:
+    rule-set:ts-clash-residential-dns:
+    - tcp://127.0.0.1:18531#AI Residential Claude
+    rule-set:ts-clash-codex-dns:
+    - tcp://127.0.0.1:18531#TS Clash Relay
+    +.local:
+    - tcp://127.0.0.1:18531#DIRECT
+    rule-set:ts-clash-whitelist-dns:
+    - tcp://127.0.0.1:18531#DIRECT
+  direct-nameserver-follow-policy: false
+  fallback: []
+  respect-rules: false
+  prefer-h3: false
+tun:
+  enable: false
+hosts:
+  domestic.test: 127.0.0.1
+  foreign.test: 127.0.0.1
+proxies:
+- name: relay
+  type: socks5
+  server: 127.0.0.1
+  port: 9
+- type: socks5
+  server: 127.0.0.1
+  port: 8
+  name: AI Residential Egress
+  udp: false
+  dialer-proxy: relay
+proxy-groups:
+- name: AI Residential Claude
+  type: select
+  proxies:
+  - REJECT
+  - AI Residential Egress
+  empty-fallback: REJECT
+- name: TS Clash Relay
+  type: select
+  proxies:
+  - relay
+  empty-fallback: REJECT
+rules:
+- IP-CIDR,127.0.0.2/32,DIRECT,no-resolve
+- DOMAIN-SUFFIX,local,DIRECT
+- AND,((DOMAIN-SUFFIX,claude.ai),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,claude.ai,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,claude.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,claude.com,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,anthropic.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,anthropic.com,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,claudeusercontent.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,claudeusercontent.com,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,claudemcpcontent.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,claudemcpcontent.com,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,downloads.claude.ai),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,downloads.claude.ai,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,ant.dev),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,ant.dev,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,antspace.dev),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,antspace.dev,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,clau.de),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,clau.de,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,ipify.org),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,ipify.org,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,ippure.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,ippure.com,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,ip.net.coffee),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,ip.net.coffee,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,ping0.cc),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,ping0.cc,AI Residential Claude
+- AND,((DOMAIN-SUFFIX,fuck-claude.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,fuck-claude.com,AI Residential Claude
+- AND,((DOMAIN-REGEX,(?i)claude),(NETWORK,UDP)),REJECT
+- DOMAIN-REGEX,(?i)claude,AI Residential Claude
+- AND,((DOMAIN-REGEX,(?i)anthropic),(NETWORK,UDP)),REJECT
+- DOMAIN-REGEX,(?i)anthropic,AI Residential Claude
+- AND,((DOMAIN,icanhazip.com),(NETWORK,UDP)),REJECT
+- DOMAIN,icanhazip.com,AI Residential Claude
+- AND,((DOMAIN,ipv4.icanhazip.com),(NETWORK,UDP)),REJECT
+- DOMAIN,ipv4.icanhazip.com,AI Residential Claude
+- AND,((DOMAIN,ipv6.icanhazip.com),(NETWORK,UDP)),REJECT
+- DOMAIN,ipv6.icanhazip.com,AI Residential Claude
+- AND,((DOMAIN,http-intake.logs.us5.datadoghq.com),(NETWORK,UDP)),REJECT
+- DOMAIN,http-intake.logs.us5.datadoghq.com,AI Residential Claude
+- AND,((PROCESS-NAME,Claude),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Claude,AI Residential Claude
+- AND,((PROCESS-NAME,Claude Helper),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Claude Helper,AI Residential Claude
+- AND,((PROCESS-NAME,Claude Helper (Renderer)),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Claude Helper (Renderer),AI Residential Claude
+- AND,((PROCESS-NAME,claude),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,claude,AI Residential Claude
+- AND,((IP-CIDR,1.1.1.1/32,no-resolve),(DST-PORT,443),(NETWORK,UDP)),REJECT
+- AND,((IP-CIDR,1.1.1.1/32,no-resolve),(DST-PORT,443)),AI Residential Claude
+- AND,((IP-CIDR,198.41.192.167/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.67/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.57/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.107/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.27/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.7/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.227/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.47/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.37/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.192.77/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.13/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.193/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.33/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.233/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.53/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.63/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.113/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.73/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.43/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR,198.41.200.23/32,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::1/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::2/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::3/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::4/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::5/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::6/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::7/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::8/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::9/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a0::10/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::1/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::2/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::3/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::4/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::5/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::6/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::7/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::8/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::9/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((IP-CIDR6,2606:4700:a8::10/128,no-resolve),(DST-PORT,7844)),DIRECT
+- AND,((DOMAIN-SUFFIX,chatgpt.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,chatgpt.com,TS Clash Relay
+- AND,((DOMAIN-SUFFIX,openai.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,openai.com,TS Clash Relay
+- AND,((DOMAIN-SUFFIX,oaistatic.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,oaistatic.com,TS Clash Relay
+- AND,((DOMAIN-SUFFIX,oaiusercontent.com),(NETWORK,UDP)),REJECT
+- DOMAIN-SUFFIX,oaiusercontent.com,TS Clash Relay
+- AND,((PROCESS-NAME,Codex),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Codex,TS Clash Relay
+- AND,((PROCESS-NAME,Codex Helper),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Codex Helper,TS Clash Relay
+- AND,((PROCESS-NAME,Codex Helper (Renderer)),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,Codex Helper (Renderer),TS Clash Relay
+- AND,((PROCESS-NAME,codex),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,codex,TS Clash Relay
+- AND,((PROCESS-NAME,clash-verge),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,clash-verge,TS Clash Relay
+- AND,((PROCESS-NAME,clash-verge.exe),(NETWORK,UDP)),REJECT
+- PROCESS-NAME,clash-verge.exe,TS Clash Relay
+- DOMAIN-SUFFIX,cn,DIRECT
+- DOMAIN-SUFFIX,domestic.test,DIRECT
+- IP-CIDR,1.0.1.0/24,DIRECT
+- NETWORK,UDP,REJECT
+- MATCH,TS Clash Relay
+x-ai-residential-overseas-policy:
+  domestic_domains:
+  - domestic.test
+  domestic_cidrs:
+  - 1.0.1.0/24
+  lan_cidrs:
+  - 127.0.0.2/32
+  exclusions: []
+x-ai-residential-original-rules:
+- MATCH,relay
+x-ai-residential-original-dns:
+  enable: true
+  nameserver:
+  - tcp://127.0.0.1:18531
+  direct-nameserver:
+  - tcp://127.0.0.1:18531
+  default-nameserver:
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - tcp://127.0.0.1:18531
+x-ai-residential-original-dns-providers: null
+rule-providers:
+  ts-clash-codex-dns:
+    type: inline
+    behavior: classical
+    payload:
+    - DOMAIN-SUFFIX,chatgpt.com
+    - DOMAIN-SUFFIX,openai.com
+    - DOMAIN-SUFFIX,oaistatic.com
+    - DOMAIN-SUFFIX,oaiusercontent.com
+  ts-clash-residential-dns:
+    type: inline
+    behavior: classical
+    payload:
+    - DOMAIN-SUFFIX,claude.ai
+    - DOMAIN-SUFFIX,claude.com
+    - DOMAIN-SUFFIX,anthropic.com
+    - DOMAIN-SUFFIX,claudeusercontent.com
+    - DOMAIN-SUFFIX,claudemcpcontent.com
+    - DOMAIN-SUFFIX,downloads.claude.ai
+    - DOMAIN-SUFFIX,ant.dev
+    - DOMAIN-SUFFIX,antspace.dev
+    - DOMAIN-SUFFIX,clau.de
+    - DOMAIN-SUFFIX,ipify.org
+    - DOMAIN-SUFFIX,ippure.com
+    - DOMAIN-SUFFIX,ip.net.coffee
+    - DOMAIN-SUFFIX,ping0.cc
+    - DOMAIN-SUFFIX,fuck-claude.com
+    - DOMAIN-REGEX,(?i)claude
+    - DOMAIN-REGEX,(?i)anthropic
+    - DOMAIN,icanhazip.com
+    - DOMAIN,ipv4.icanhazip.com
+    - DOMAIN,ipv6.icanhazip.com
+    - DOMAIN,http-intake.logs.us5.datadoghq.com
+  ts-clash-whitelist-dns:
+    type: inline
+    behavior: classical
+    payload:
+    - DOMAIN-SUFFIX,local
+    - DOMAIN-SUFFIX,cn
+    - DOMAIN-SUFFIX,domestic.test
+find-process-mode: strict
+profile:
+  store-selected: false
